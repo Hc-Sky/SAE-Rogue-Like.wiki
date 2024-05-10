@@ -153,10 +153,9 @@ Après avoir choisit, à l’aide du menu principal, de commencer une nouvelle p
 | Tiny Zombie | 20 | 25 | 55 | 600 | 100 |
 | Wogol | 200 | 20 | 50 | 600 | 150 |
 
-# Potions
-<html>
 <body>
-<!--StartFragment-->
+<!--StartFragment--><h1>Potions</h1>
+
 Nom | Effet | Duration sec
 -- | -- | --
 Force | Augmente la force x2 | 20
@@ -164,6 +163,6 @@ Force | Augmente la force x2 | 20
   |   |  
 
 
-<!-- notionvc: cbfed5a0-7ea7-4134-8fd9-3311a0b11fe5 --><!--EndFragment-->
+<!-- notionvc: 5fccedf4-e798-49b0-b5e1-ef212ba496b8 --><!--EndFragment-->
 </body>
 </html>
